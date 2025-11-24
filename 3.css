@@ -1,0 +1,108 @@
+/* ===== MAIN ===== */
+main {
+  padding: 50px 10%;
+  color: #fff;
+  background-color: #0a0a1f;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* --- Giới thiệu --- */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ccff;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+.about-img img {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+}
+
+/* --- Album nổi bật --- */
+.album {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.album h2 {
+  font-size: 36px;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ccff;
+  margin-bottom: 40px;
+}
+
+.album-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.album-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+  width: 250px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+.album-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+}
+
+.album-item img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* --- Tin tức --- */
+.news h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ccff;
+  margin-bottom: 30px;
+}
+
+.news-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,255,255,0.3);
+}
+
+.news-container article h3 {
+  color: #00ffff;
+  margin-bottom: 8px;
+}
+
+.news-container article p {
+  color: #ddd;
+  line-height: 1.6;
+}

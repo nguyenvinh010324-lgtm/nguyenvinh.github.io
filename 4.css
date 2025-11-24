@@ -1,0 +1,77 @@
+/* ===== FOOTER ===== */
+footer {
+  background: linear-gradient(180deg, #001f3f, #000814);
+  color: #fff;
+  padding: 50px 10% 20px;
+  text-align: center;
+  box-shadow: 0 -5px 20px rgba(0, 255, 255, 0.2);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-about, .footer-links, .footer-social {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-about h3,
+.footer-links h3,
+.footer-social h3 {
+  color: #00ffff;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #00ccff;
+}
+
+.footer-about p {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Liên kết nhanh */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #00ffff;
+  text-shadow: 0 0 5px #00ccff;
+}
+
+/* Mạng xã hội */
+.social-icons a img {
+  width: 35px;
+  margin: 0 8px;
+  filter: brightness(0) invert(1);
+  transition: 0.3s;
+}
+
+.social-icons a img:hover {
+  filter: drop-shadow(0 0 8px #00ffff);
+  transform: scale(1.1);
+}
+
+/* Dòng bản quyền */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 15px;
+  font-size: 14px;
+  color: #aaa;
+}

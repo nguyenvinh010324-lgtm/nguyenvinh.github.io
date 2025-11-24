@@ -1,0 +1,83 @@
+/* ====== BANNER SƠN TÙNG M-TP ====== */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 20px;
+    margin: 30px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Ảnh nền */
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%) contrast(110%) saturate(120%);
+    transition: 0.6s ease;
+}
+
+.banner:hover img {
+    filter: brightness(40%) blur(2px);
+}
+
+/* Nội dung chữ */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Tiêu đề */
+.banner-text h2 {
+    font-size: 55px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ccff, 0 0 40px #0099ff;
+}
+
+/* Câu trích dẫn */
+.banner-text p {
+    font-size: 22px;
+    font-style: italic;
+    color: #f0f0f0;
+    text-shadow: 0 0 8px rgba(0,255,255,0.6);
+    margin-bottom: 25px;
+}
+
+/* Nút bấm */
+.banner-text button {
+    padding: 12px 30px;
+    font-size: 18px;
+    background: linear-gradient(90deg, #00ccff, #0066ff);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00ccff;
+    transition: 0.3s ease;
+}
+
+.banner-text button:hover {
+    background: linear-gradient(90deg, #0099ff, #0033cc);
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #00ffff;
+}
+
+/* Hiệu ứng xuất hiện chữ */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translate(-50%, -40%); }
+    to { opacity: 1; transform: translate(-50%, -50%); }
+}
+a {
+    text-decoration: none;
+    color: white;
+}
